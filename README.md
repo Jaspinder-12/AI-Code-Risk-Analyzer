@@ -5,7 +5,7 @@
 AICodeRisk analyses AI-generated Python code for security vulnerabilities.
 
 ## Live Demo
-[https://aicoderisk.onrender.com/](https://aicoderisk-v1.onrender.com/)
+[https://ai-code-risk-analyzer.ai.studio](https://ai-code-risk-analyzer.ai.studio)
 
 ## Features
 - **SQL injection detection**
