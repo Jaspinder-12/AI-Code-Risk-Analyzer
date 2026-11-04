@@ -1,7 +1,5 @@
 # AICodeRisk
 
-# AICodeRisk
-
 AICodeRisk analyses AI-generated Python code for security vulnerabilities.
 
 ## Live Demo
